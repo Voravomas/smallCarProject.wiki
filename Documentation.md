@@ -28,5 +28,6 @@ The list of all the details for the one car:
 2. Controlling speed from the distance
 3. Line sensor
 4. 5 cars assembled
+5. Mobile application with different modes, such as: control from phone, "follow line", "escape from maze".
 ---
 ### 
