@@ -17,7 +17,9 @@ The list of all the details for the one car:
 ---
 ### Scheme:
 ---
-![](https://github.com/Voravomas/smallCarProject/blob/master/bluetooth_car_ver2/photos/photo_2019-12-24_14-34-20.jpg ### What have we done:)
+![](https://github.com/Voravomas/smallCarProject/blob/master/bluetooth_car_ver2/photos/photo_2019-12-24_14-34-20.jpg) 
+---
+### What have we done:
 ---
 1. We make the car drive by pressing the button on the STM. We connected engines and STM to the motor drive, and connected the power(batteries).It had 5 states: forward, back, left, right, stop
 2. We connected the Bluetooth module to the STM and connected the phone to this module. From the Bluetooth terminal app on the phone, we were able to send commands to the car, by simply pressing buttons.
